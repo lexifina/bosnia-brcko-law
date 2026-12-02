@@ -1,0 +1,17 @@
+{
+ "corpus": "ba/brcko/acts",
+ "path": "bosnia-and-herzegovina/brcko/acts",
+ "acts": 94,
+ "future_branch": "buducnost",
+ "publisher": "Skupština Brčko distrikta BiH (skupstinabd.ba)",
+ "name": "Brčko District",
+ "code": "BA-BRC",
+ "language": "bs",
+ "coverage": "94 acts, 94 dated versions from 2000-06-08 to 2026-10-28; current text only, as the publisher gave it",
+ "history": "current-only",
+ "history_from": "2000-06-08",
+ "record_to": "2026-11-09",
+ "checked_on": "2026-11-09",
+ "record_note": "Publisher: Skupština Brčko distrikta BiH (skupstinabd.ba).",
+ "in_force_trailer": "In-force"
+}
